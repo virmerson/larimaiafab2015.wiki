@@ -19,7 +19,7 @@ Postgresql
 Java , JSF , Primefaces, Spring, Hibernate
 
 
-Requisitos Funcionais
+###Requisitos funcionais###
 
 Cadastros (CRUD): Cliente, Produto, TipoEvento, Usuario, Cidade, Estado
  
