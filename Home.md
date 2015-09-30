@@ -31,3 +31,9 @@ Relatórios:
 	Buscas de pedidos por período de data do Evento (data inicial evento, data final evento)
 	
 Contrato: Impressão de contrato do pedido
+
+###Diagrama de Classes###
+
+
+![](https://meocloud.pt/link/1665c8c6-302e-463f-830f-fae8fc73e065/DiagramaDeClasse.png/)
+
