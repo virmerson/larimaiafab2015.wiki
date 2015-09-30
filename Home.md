@@ -35,5 +35,5 @@ Contrato: Impressão de contrato do pedido
 ###Diagrama de Classes###
 
 
-![](https://meocloud.pt/link/1665c8c6-302e-463f-830f-fae8fc73e065/DiagramaDeClasse.png/)
+[Ver Diagrama ](https://meocloud.pt/link/1665c8c6-302e-463f-830f-fae8fc73e065/DiagramaDeClasse.png/)
 
